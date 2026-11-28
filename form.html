@@ -4,85 +4,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Share your experience by reviewing a product.">
+    <meta name="description" content="Submit a product review and share your experience with useful product features.">
     <meta name="author" content="Folake Folarin Akinduro">
-    <title>Product Review Form</title>
+    <title>Product Review Form | WDD 131</title>
     <link rel="stylesheet" href="styles/form.css">
     <script src="scripts/form.js" defer></script>
 </head>
+
 <body>
     <header>
         <h1>Product Review</h1>
     </header>
 
     <main>
+        <h2>Share Your Experience</h2>
+        <p class="intro">Please complete the form below to review your product.</p>
+
         <form method="get" action="review.html">
+
+            <p class="required-note">
+                Fields marked with <span class="required">*</span> are required.
+            </p>
 
             <fieldset>
                 <legend>Product Information</legend>
 
-                <label for="productName">Product Name</label>
+                <label for="productName">
+                    Product Name <span class="required">*</span>
+                </label>
+
                 <select id="productName" name="productName" required>
                     <option value="" disabled selected>Select a Product ...</option>
                 </select>
             </fieldset>
 
             <fieldset>
-                <legend>Overall Rating</legend>
+                <legend>
+                    Overall Rating <span class="required">*</span>
+                </legend>
 
-                <div class="rating">
-                    <label for="rating1">☆<input type="radio" id="rating1" name="rating" value="1" required>1</label>
-                    <label for="rating2">☆☆<input type="radio" id="rating2" name="rating" value="2">2</label>
-                    <label for="rating3">☆☆☆<input type="radio" id="rating3" name="rating" value="3">3</label>
-                    <label for="rating4">☆☆☆☆<input type="radio" id="rating4" name="rating" value="4">4</label>
-                    <label for="rating5">☆☆☆☆☆<input type="radio" id="rating5" name="rating" value="5">5</label>
+                <div class="rating-options">
+
+                    <label for="rating1">
+                        <input type="radio" id="rating1" name="rating" value="1" required>
+                        <span>☆</span>
+                        <small>1 Star</small>
+                    </label>
+
+                    <label for="rating2">
+                        <input type="radio" id="rating2" name="rating" value="2" required>
+                        <span>☆☆</span>
+                        <small>2 Stars</small>
+                    </label>
+
+                    <label for="rating3">
+                        <input type="radio" id="rating3" name="rating" value="3" required>
+                        <span>☆☆☆</span>
+                        <small>3 Stars</small>
+                    </label>
+
+                    <label for="rating4">
+                        <input type="radio" id="rating4" name="rating" value="4" required>
+                        <span>☆☆☆☆</span>
+                        <small>4 Stars</small>
+                    </label>
+
+                    <label for="rating5">
+                        <input type="radio" id="rating5" name="rating" value="5" required>
+                        <span>☆☆☆☆☆</span>
+                        <small>5 Stars</small>
+                    </label>
+
                 </div>
             </fieldset>
 
             <fieldset>
-                <legend>Installation Date</legend>
+                <legend>Installation Information</legend>
 
-                <label for="installationDate">Date of Installation</label>
-                <input type="date" id="installationDate" name="installationDate" required>
+                <label for="installationDate">
+                    Date of Installation <span class="required">*</span>
+                </label>
+
+                <input type="date" id="installationDate"
+                    name="installationDate" required>
             </fieldset>
 
             <fieldset>
                 <legend>Useful Features</legend>
+
                 <p>Select all the features you found useful:</p>
 
-                <label for="durability">
-                    <input type="checkbox" id="durability" name="features" value="Durability">
+                <label class="checkbox-label" for="durability">
+                    <input type="checkbox" id="durability"
+                        name="features" value="Durability">
                     Durability
                 </label>
 
-                <label for="ease">
-                    <input type="checkbox" id="ease" name="features" value="Ease of Use">
+                <label class="checkbox-label" for="ease">
+                    <input type="checkbox" id="ease"
+                        name="features" value="Ease of Use">
                     Ease of Use
                 </label>
 
-                <label for="performance">
-                    <input type="checkbox" id="performance" name="features" value="Performance">
+                <label class="checkbox-label" for="performance">
+                    <input type="checkbox" id="performance"
+                        name="features" value="Performance">
                     Performance
                 </label>
 
-                <label for="design">
-                    <input type="checkbox" id="design" name="features" value="Design">
+                <label class="checkbox-label" for="design">
+                    <input type="checkbox" id="design"
+                        name="features" value="Design">
                     Design
                 </label>
+
             </fieldset>
 
             <fieldset>
                 <legend>Written Review</legend>
 
                 <label for="review">Your Review (Optional)</label>
-                <textarea id="review" name="review" rows="5"></textarea>
+
+                <textarea id="review" name="review"
+                    rows="5"
+                    placeholder="Share your experience with this product..."></textarea>
             </fieldset>
 
             <fieldset>
                 <legend>Your Information</legend>
 
                 <label for="userName">Your Name (Optional)</label>
-                <input type="text" id="userName" name="userName">
+
+                <input type="text" id="userName" name="userName"
+                    autocomplete="name">
             </fieldset>
 
             <input type="submit" value="Submit Review">

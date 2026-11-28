@@ -28,10 +28,10 @@ const products = [
     }
 ];
 
-// Get the product select element
+// Select the product dropdown
 const productSelect = document.querySelector("#productName");
 
-// Create product options dynamically
+// Dynamically create product options
 products.forEach((product) => {
     const option = document.createElement("option");
 
@@ -41,10 +41,12 @@ products.forEach((product) => {
     productSelect.appendChild(option);
 });
 
-// Display last modified date in the footer
+// Display the last modified date
 document.querySelector("#lastModified").textContent = document.lastModified;
 
-// Confirm that the form was submitted
-document.querySelector("form").addEventListener("submit", () => {
+// Track successful form submissions
+const reviewForm = document.querySelector("form");
+
+reviewForm.addEventListener("submit", () => {
     sessionStorage.setItem("reviewSubmitted", "true");
 });
