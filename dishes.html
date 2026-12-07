@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore traditional Nigerian dishes, their ingredients, and cultural importance.">
+    <meta name="author" content="Folake Folarin Akinduro">
+
+    <title>Nigerian Dishes | Taste of Nigeria</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="styles/food.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🍲 Taste of Nigeria</div>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="dishes.html">Nigerian Dishes</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Discover Nigerian Dishes</h1>
+            <p>
+                Nigerian cuisine is rich in flavour, variety, and tradition.
+                Explore some popular dishes enjoyed across the country.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Traditional Foods of Nigeria</h2>
+
+            <div class="search-container">
+                <label for="dish-search">Search Nigerian dishes</label>
+                <input
+                    type="search"
+                    id="dish-search"
+                    placeholder="Search by dish or category..."
+                >
+            </div>
+
+            <div class="dish-grid">
+
+                <article class="dish-card">
+                    <img
+                        src="images/jollof-rice.jpg"
+                        alt="A plate of Nigerian Jollof rice"
+                        width="500"
+                        height="350"
+                    >
+                    <div class="dish-content">
+                        <h3>Jollof Rice</h3>
+                        <p><strong>Region:</strong> Popular nationwide</p>
+                        <p><strong>Main ingredients:</strong> Rice, tomatoes, peppers, onions, and spices.</p>
+                        <p>
+                            Jollof rice is a well-loved one-pot meal often
+                            served at parties, weddings, and family gatherings.
+                        </p>
+                        <button class="favorite-button" data-dish="Jollof Rice">
+                            Save Favourite
+                        </button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img
+                        src="images/egusi-soup.jpg"
+                        alt="A bowl of traditional Egusi soup"
+                        width="500"
+                        height="350"
+                        loading="lazy"
+                    >
+                    <div class="dish-content">
+                        <h3>Egusi Soup</h3>
+                        <p><strong>Region:</strong> Popular in many southern and central communities</p>
+                        <p><strong>Main ingredients:</strong> Ground melon seeds, vegetables, palm oil, and seasonings.</p>
+                        <p>
+                            Egusi soup is a traditional favourite commonly
+                            enjoyed with pounded yam, fufu, or other swallows.
+                        </p>
+                        <button class="favorite-button" data-dish="Egusi Soup">
+                            Save Favourite
+                        </button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img
+                        src="images/pounded-yam.jpg"
+                        alt="Pounded yam served with Nigerian soup"
+                        width="500"
+                        height="350"
+                        loading="lazy"
+                    >
+                    <div class="dish-content">
+                        <h3>Pounded Yam</h3>
+                        <p><strong>Region:</strong> Common in southwestern and other parts of Nigeria</p>
+                        <p><strong>Main ingredients:</strong> Yam and water.</p>
+                        <p>
+                            Pounded yam is a smooth swallow traditionally
+                            prepared by pounding boiled yam until soft and stretchy.
+                        </p>
+                        <button class="favorite-button" data-dish="Pounded Yam">
+                            Save Favourite
+                        </button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img
+                        src="images/suya.jpg"
+                        alt="Spicy grilled Nigerian beef suya"
+                        width="500"
+                        height="350"
+                        loading="lazy"
+                    >
+                    <div class="dish-content">
+                        <h3>Suya</h3>
+                        <p><strong>Region:</strong> Northern Nigeria, enjoyed nationwide</p>
+                        <p><strong>Main ingredients:</strong> Beef, ground peanuts, and spices.</p>
+                        <p>
+                            Suya is a popular grilled meat delicacy known
+                            for its spicy seasoning and smoky flavour.
+                        </p>
+                        <button class="favorite-button" data-dish="Suya">
+                            Save Favourite
+                        </button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img
+                        src="images/moi-moi.jpg"
+                        alt="Nigerian Moi Moi bean pudding"
+                        width="500"
+                        height="350"
+                        loading="lazy"
+                    >
+                    <div class="dish-content">
+                        <h3>Moi Moi</h3>
+                        <p><strong>Region:</strong> Popular in southwestern Nigeria and beyond</p>
+                        <p><strong>Main ingredients:</strong> Beans, peppers, onions, and seasoning.</p>
+                        <p>
+                            Moi Moi is a steamed bean pudding often served
+                            with rice, pap, or other meals.
+                        </p>
+                        <button class="favorite-button" data-dish="Moi Moi">
+                            Save Favourite
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="favorite-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="current-year"></span>
+            Taste of Nigeria | Folake Folarin Akinduro
+        </p>
+        <p><a href="references.html">References</a></p>
+        <p id="last-modified"></p>
+    </footer>
+
+    <script src="scripts/food.js" defer></script>
+</body>
+</html>

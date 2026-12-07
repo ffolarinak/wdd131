@@ -4,103 +4,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="WDD 131 Dynamic Web Fundamentals homepage created by Folake Folarin Akinduro. Learn about my interests, studies, and Nigeria.">
+    <meta name="description" content="Discover the delicious flavours, traditional dishes, and rich food culture of Nigeria with Taste of Nigeria.">
     <meta name="author" content="Folake Folarin Akinduro">
 
-    <title>WDD 131 – Dynamic Web Fundamentals – Folake Folarin Akinduro</title>
+    <title>Taste of Nigeria | Discover Nigerian Food</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="styles/base.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 
-    <script src="scripts/getdates.js" defer></script>
+    <link rel="stylesheet" href="styles/food.css">
+    <script src="scripts/food.js" defer></script>
 </head>
 
 <body>
     <header>
-        <span id="course-title">WDD 131 – Dynamic Web Fundamentals</span>
+        <div class="header-content">
+            <div class="logo">🍲 Taste of Nigeria</div>
 
-        <nav>
-            <a href="https://www.linkedin.com/">LinkedIn</a>
-            <a href="https://byupw.instructure.com/">Canvas</a>
-            <a href="https://www.churchofjesuschrist.org/study/scriptures">Scripture</a>
-            <a href="#">Final Project</a>
-        </nav>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="dishes.html">Nigerian Dishes</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <h1>Folake Folarin Akinduro</h1>
+        <section class="hero">
+            <h1>Welcome to Taste of Nigeria</h1>
 
-        <section class="card">
-            <h2>About Me</h2>
+            <p>
+                Discover the rich flavours, delicious traditional dishes,
+                and beautiful food culture of Nigeria.
+            </p>
 
-            <div>
-                <p>
-                    My name is Folake Folarin Akinduro. I am a BYU-Pathway
-                    student currently studying Software Development.
-                    I enjoy learning new skills, solving problems, and
-                    discovering how technology can make everyday tasks easier.
-                </p>
-
-                <p>
-                    I look forward to developing my web design and programming
-                    skills through this course.
-                </p>
-            </div>
-
-            <img src="./images/profile.jpg"
-                 alt="Portrait of Folake Folarin Akinduro"
-                 width="300"
-                 height="300">
+            <img
+                src="images/jollof-rice.jpg"
+                alt="A delicious plate of Nigerian Jollof rice"
+                width="1200"
+                height="800">
         </section>
 
-        <section class="card">
-            <h2>My Country: Nigeria</h2>
+        <section>
+            <h2 class="section-title">Explore Nigerian Food</h2>
 
-            <div>
-                <p>
-                    Nigeria is a country in West Africa known for its rich
-                    culture, diverse languages, delicious food, and welcoming
-                    people. Its largest city is Lagos, an important centre
-                    for business and entertainment.
-                </p>
+            <p>
+                Nigerian food brings families and communities together.
+                From spicy rice dishes to traditional soups and grilled
+                delicacies, every meal tells a story about our culture
+                and heritage.
+            </p>
 
-                <p>
-                    Nigeria is home to beautiful landscapes, lively markets,
-                    and many different cultural traditions.
-                </p>
-
-                <p>Useful learning resources:</p>
-
-                <ul>
-                    <li>
-                        <a href="https://www.byupathway.edu/">BYU-Pathway Worldwide</a>
-                    </li>
-                    <li>
-                        <a href="https://www.w3schools.com/html/">HTML Tutorial</a>
-                    </li>
-                    <li>
-                        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS Guide</a>
-                    </li>
-                </ul>
+            <div class="search-area">
+                <label for="dish-search">Search for a Nigerian dish:</label>
+                <input
+                    type="search"
+                    id="dish-search"
+                    placeholder="Try Jollof rice or Egusi soup">
             </div>
 
-            <img src="images/nigeria.jpg"
-                 alt="A photograph representing Nigeria"
-                 width="300"
-                 height="200">
+            <div id="dish-list" class="dish-grid">
+                <article class="dish-card">
+                    <img src="images/jollof-rice.jpg"
+                         alt="Nigerian Jollof rice"
+                         width="500" height="350">
+                    <div class="dish-content">
+                        <h3>Jollof Rice</h3>
+                        <p>A popular one-pot rice dish cooked with tomatoes, peppers, and spices.</p>
+                        <button class="favorite-button" data-dish="Jollof Rice">Save Favourite</button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img src="images/egusi-soup.jpg"
+                         alt="Traditional Nigerian Egusi soup"
+                         width="500" height="350" loading="lazy">
+                    <div class="dish-content">
+                        <h3>Egusi Soup</h3>
+                        <p>A rich Nigerian soup prepared with ground melon seeds and vegetables.</p>
+                        <button class="favorite-button" data-dish="Egusi Soup">Save Favourite</button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img src="images/pounded-yam.jpg"
+                         alt="Pounded yam served with traditional soup"
+                         width="500" height="350" loading="lazy">
+                    <div class="dish-content">
+                        <h3>Pounded Yam</h3>
+                        <p>A smooth, stretchy swallow commonly enjoyed with Nigerian soups.</p>
+                        <button class="favorite-button" data-dish="Pounded Yam">Save Favourite</button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img src="images/suya.jpg"
+                         alt="Spicy Nigerian grilled beef suya"
+                         width="500" height="350" loading="lazy">
+                    <div class="dish-content">
+                        <h3>Suya</h3>
+                        <p>Spicy grilled meat seasoned with a traditional Nigerian spice blend.</p>
+                        <button class="favorite-button" data-dish="Suya">Save Favourite</button>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <img src="images/moi-moi.jpg"
+                         alt="Nigerian steamed bean pudding called Moi Moi"
+                         width="500" height="350" loading="lazy">
+                    <div class="dish-content">
+                        <h3>Moi Moi</h3>
+                        <p>A savoury steamed bean pudding made with blended beans and peppers.</p>
+                        <button class="favorite-button" data-dish="Moi Moi">Save Favourite</button>
+                    </div>
+                </article>
+            </div>
+
+            <p id="favorite-message" aria-live="polite"></p>
         </section>
     </main>
 
     <footer>
-        <p>
-            &copy; <span id="currentyear"></span>
-            Folake Folarin Akinduro | Lagos, Nigeria
-        </p>
-
-        <p id="lastModified"></p>
+        <p>&copy; <span id="current-year"></span> Taste of Nigeria | Folake Folarin Akinduro</p>
+        <p><a href="references.html">References</a></p>
+        <p id="last-modified"></p>
     </footer>
 </body>
 </html>
