@@ -1,28 +1,90 @@
 
-// Contact form functionality
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Taste of Nigeria to share feedback, questions, and your favourite Nigerian dishes.">
+    <meta name="author" content="Folake Folarin Akinduro">
 
-const contactForm = document.querySelector("#contact-form");
-const formMessage = document.querySelector("#form-message");
+    <title>Contact Us | Taste of Nigeria</title>
 
-// Display current year
-document.querySelector("#current-year").textContent =
-    new Date().getFullYear();
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 
-// Display last modified date
-document.querySelector("#last-modified").textContent =
-    `Last modified: ${document.lastModified}`;
+    <link rel="stylesheet" href="styles/food.css">
+    <script src="scripts/contact.js" defer></script>
+</head>
 
-// Handle contact form submission
-contactForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🍲 Taste of Nigeria</div>
 
-    const name = document.querySelector("#name").value.trim();
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="dishes.html">Nigerian Dishes</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-    formMessage.textContent =
-        `Thank you, ${name}! Your message has been received.`;
+    <main>
+        <section class="hero">
+            <h1>Contact Taste of Nigeria</h1>
+            <p>
+                We would love to hear from you! Share your thoughts,
+                ask questions, or tell us about your favourite Nigerian food.
+            </p>
+        </section>
 
-    formMessage.style.color = "green";
-    formMessage.style.fontWeight = "bold";
+        <section>
+            <h2 class="section-title">Send Us a Message</h2>
 
-    contactForm.reset();
-});
+            <form id="contact-form">
+                <p>
+                    <label for="name">Full Name</label><br>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="favorite-food">Favourite Nigerian Dish</label><br>
+                    <select id="favorite-food" name="favorite-food" required>
+                        <option value="">Select a dish</option>
+                        <option value="Jollof Rice">Jollof Rice</option>
+                        <option value="Egusi Soup">Egusi Soup</option>
+                        <option value="Pounded Yam">Pounded Yam</option>
+                        <option value="Suya">Suya</option>
+                        <option value="Moi Moi">Moi Moi</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Your Message</label><br>
+                    <textarea id="message" name="message"
+                              rows="6" required></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p id="form-message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Taste of Nigeria | Folake Folarin Akinduro</p>
+        <p><a href="references.html">References</a></p>
+        <p id="last-modified"></p>
+    </footer>
+</body>
+</html>
